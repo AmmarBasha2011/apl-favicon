@@ -3,7 +3,7 @@
  "package": "favicon",
  "version": "1.0.0",
  "title": "مكتبة favicon للغة APL",
- "description": "مكتبة favicon للغة APL. كلمات عربية للغة APL تلف حزمة favicon.",
+ "description": "جلب أيقونة المواقع بأسماء عربية: قراءة الوسوم والرابط الافتراضي.",
  "entry": "favicon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
